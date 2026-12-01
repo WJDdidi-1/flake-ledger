@@ -5,6 +5,14 @@
 
 Ranks flaky tests from JUnit XML across CI runs, including passed-on-retry.
 
+
+```sh
+npm install -g flake-ledger
+flake-ledger scan path/to/runs
+```
+
+Requires Node.js 18 or newer. [Other ways to install](#install).
+
 Retries turn a red run green, so the same test burns CI time indefinitely; each
 run's JUnit XML is inspected alone and the passed-on-retry evidence is
 discarded. `flake-ledger` reads every JUnit XML under a directory, groups shards
